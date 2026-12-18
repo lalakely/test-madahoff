@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Projet test MADA.H</title>
+  <link rel="icon" href="icone.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <header>
+      <img src="icone.svg" alt="" width="48" height="48">
+      <div>
+        <h1>Projet test MADA.H</h1>
+        <p>Si vous lisez cette page, le site est servi. Les contrôles ci-dessous vérifient le reste.</p>
+      </div>
+    </header>
+
+    <section aria-labelledby="t-controles">
+      <div class="ligne">
+        <h2 id="t-controles">Contrôles</h2>
+        <button type="button" id="relancer">Relancer</button>
+      </div>
+      <p id="bilan" role="status">Contrôles en cours…</p>
+      <ul id="controles"></ul>
+      <noscript>JavaScript est désactivé : les contrôles ne peuvent pas s'exécuter.</noscript>
+    </section>
+
+    <section aria-labelledby="t-infos">
+      <h2 id="t-infos">Version en ligne</h2>
+      <dl>
+        <div><dt>Version</dt><dd id="version">–</dd></div>
+        <div><dt>Adresse</dt><dd id="adresse">–</dd></div>
+        <div><dt>Page ouverte à</dt><dd id="heure">–</dd></div>
+      </dl>
+      <p>Pour tester un redéploiement, changez le numéro dans <code>version.json</code>, envoyez la modification, puis redéployez.</p>
+    </section>
+
+    <p><a href="page2.html">Ouvrir la deuxième page</a></p>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
